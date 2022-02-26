@@ -12,3 +12,5 @@ List of Classes:
 The data structure for the address book is an ArrayList. For the loading operation, it is O(n). For the addition operation, it is O(1). For the removal operation, it is O(1). For the finding operation, it is O(n). For the listing of operations, it is O(n). And for the saving operation, it is O(n).
 
 JavaDoc URL: [Address Book Application JavaDoc](https://andersonadrian.github.io/AddressBookApplication/)
+
+UML/Design: 
