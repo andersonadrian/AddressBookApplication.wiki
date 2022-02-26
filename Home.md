@@ -29,5 +29,8 @@ Removal of Entry
 Entry does not exist
 ![entryDoesNotExist](https://user-images.githubusercontent.com/74568128/155827098-950dc6e3-6683-4b58-9805-e9d15aa4c8e0.JPG)
 
+Commit History
+![commit-history-1](https://user-images.githubusercontent.com/74568128/155831034-4e53f019-c002-41dd-b759-8ccca93cb302.JPG)
 
+![commit-history-2](https://user-images.githubusercontent.com/74568128/155831038-fd5c769e-1c31-422d-bca5-694700d36ef8.JPG)
 
