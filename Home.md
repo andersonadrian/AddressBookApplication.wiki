@@ -16,3 +16,18 @@ JavaDoc URL: [Address Book Application JavaDoc](https://andersonadrian.github.io
 UML/Design:
 ![Project 1 UML Class](https://user-images.githubusercontent.com/74568128/155824607-bc53f480-fe77-4300-9047-bcf5a8a7d121.jpeg)
  
+Working Screenshots:
+Read from a file
+![readFromAFile](https://user-images.githubusercontent.com/74568128/155827021-1d6ab797-55e7-4c3e-b368-2124262e4b0c.JPG)
+
+Added by User
+![enterAddressFromAUser](https://user-images.githubusercontent.com/74568128/155827048-003ebd08-e266-420a-a3f9-73e90e98a480.JPG)
+
+Removal of Entry
+![deleteFromDatabase](https://user-images.githubusercontent.com/74568128/155827067-8a56d0eb-1063-49a0-8388-1d6fd2786f33.JPG)
+
+Entry does not exist
+![entryDoesNotExist](https://user-images.githubusercontent.com/74568128/155827098-950dc6e3-6683-4b58-9805-e9d15aa4c8e0.JPG)
+
+
+
