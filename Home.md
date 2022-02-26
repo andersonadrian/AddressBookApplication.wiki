@@ -13,4 +13,6 @@ The data structure for the address book is an ArrayList. For the loading operati
 
 JavaDoc URL: [Address Book Application JavaDoc](https://andersonadrian.github.io/AddressBookApplication/)
 
-UML/Design: 
+UML/Design:
+![Project 1 UML Class](https://user-images.githubusercontent.com/74568128/155824607-bc53f480-fe77-4300-9047-bcf5a8a7d121.jpeg)
+ 
