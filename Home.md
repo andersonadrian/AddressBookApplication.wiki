@@ -16,7 +16,7 @@ JavaDoc URL: [Address Book Application JavaDoc](https://andersonadrian.github.io
 UML/Design:
 ![Project 1 UML Class](https://user-images.githubusercontent.com/74568128/155824607-bc53f480-fe77-4300-9047-bcf5a8a7d121.jpeg)
 
-YouTube Video: https://youtu.be/gazKHtTDKEQ
+YouTube Video: [Address Book Application Video](https://youtu.be/gazKHtTDKEQ)
  
 Working Screenshots:
 Read from a file
